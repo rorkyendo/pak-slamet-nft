@@ -1,0 +1,60 @@
+{
+  "name": "Pak Slamet #026",
+  "symbol": "SLAMET",
+  "description": "Pak Slamet Cyberpunk edition — GaspolMedia farmer avatar, Rare tier. Tech/urban/cyberpunk collectible PFP.",
+  "image": "https://rorkyendo.github.io/pak-slamet-nft/images/026.png",
+  "seller_fee_basis_points": 500,
+  "attributes": [
+    {
+      "trait_type": "Theme",
+      "value": "Cyberpunk"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Electric Indigo"
+    },
+    {
+      "trait_type": "Background Style",
+      "value": "Solid"
+    },
+    {
+      "trait_type": "Colorway",
+      "value": "Sunset Neon"
+    },
+    {
+      "trait_type": "Effect",
+      "value": "Sparkle Field"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leaf Pin"
+    },
+    {
+      "trait_type": "Framing",
+      "value": "Classic Bust"
+    },
+    {
+      "trait_type": "Pose",
+      "value": "Mirrored"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://rorkyendo.github.io/pak-slamet-nft/images/026.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "7QHVHBjDzm9dm916ZSQEJGiPrmqaRbXkkgk9d4Eon2tv",
+        "share": 100
+      }
+    ]
+  }
+}

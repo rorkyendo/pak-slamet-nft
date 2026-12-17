@@ -1,0 +1,26 @@
+{
+  "name": "Pak Slamet: Tech Urban Cyberpunk",
+  "symbol": "SLAMET",
+  "description": "100 Pak Slamet avatar NFTs — GaspolMedia farmer in tech, urban and cyberpunk themes. Bold-outline collectible PFPs.",
+  "image": "https://rorkyendo.github.io/pak-slamet-nft/contact-sheet-12.jpg",
+  "seller_fee_basis_points": 500,
+  "properties": {
+    "files": [
+      {
+        "uri": "https://rorkyendo.github.io/pak-slamet-nft/images/001.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "7QHVHBjDzm9dm916ZSQEJGiPrmqaRbXkkgk9d4Eon2tv",
+        "share": 100
+      }
+    ]
+  },
+  "collection": {
+    "name": "Pak Slamet: Tech Urban Cyberpunk",
+    "family": "GaspolMedia"
+  }
+}

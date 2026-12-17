@@ -1,0 +1,60 @@
+{
+  "name": "Pak Slamet #067",
+  "symbol": "SLAMET",
+  "description": "Pak Slamet Tech edition — GaspolMedia farmer avatar, Common tier. Tech/urban/cyberpunk collectible PFP.",
+  "image": "https://rorkyendo.github.io/pak-slamet-nft/images/067.png",
+  "seller_fee_basis_points": 500,
+  "attributes": [
+    {
+      "trait_type": "Theme",
+      "value": "Tech"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Emerald Grid"
+    },
+    {
+      "trait_type": "Background Style",
+      "value": "Radial Glow"
+    },
+    {
+      "trait_type": "Colorway",
+      "value": "Violet Circuit"
+    },
+    {
+      "trait_type": "Effect",
+      "value": "Clean"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leaf Pin"
+    },
+    {
+      "trait_type": "Framing",
+      "value": "Classic Bust"
+    },
+    {
+      "trait_type": "Pose",
+      "value": "Mirrored"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Common"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://rorkyendo.github.io/pak-slamet-nft/images/067.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image",
+    "creators": [
+      {
+        "address": "7QHVHBjDzm9dm916ZSQEJGiPrmqaRbXkkgk9d4Eon2tv",
+        "share": 100
+      }
+    ]
+  }
+}
